@@ -147,9 +147,9 @@ Mahu hinnang: 1-mitte väga mahukas, 5-väga mahukas
 
 
     Meie projekt on senimaani kulgenud väga kenasti ning ilma suuremate probleemideta ning me oleme oma asjadega
-    suhtleilselt järjel. AGA mis pole okei on see, et praktikumi tunnis ei õpetata raamistikke kasutama ning väga
-    paljud tudengid on positsioonis, kus nad ei saa hakkama ning tunnis ei aidata sellele kuidagi kaasa. Samuti pole
-    pooltel tudengitel (Ari IT) vastavaid teadmisi aine läbimiseks ning pole reaalne, et Javat esimest korda nägevad
+    suhteliselt järjel. AGA mis pole okei on see, et praktikumi tunnis ei õpetata raamistikke kasutama ning väga
+    paljud tudengid on seisus, kus nad ei saa hakkama ning tunnis ei aidata sellele kuidagi kaasa. Samuti pole
+    pooltel tudengitel (Äri IT) vastavaid teadmisi aine läbimiseks ning pole reaalne, et Javat esimest korda nägevad
     inimesed peavad tegema Springiga projekti. Vähim, mis te teha võiks, oleks praktikumides projekti setupi kasvõi
     õpetada.
 
