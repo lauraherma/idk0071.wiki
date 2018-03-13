@@ -214,6 +214,8 @@ Uue andmebaasi serveri leidmine
 
 Developisse otse pushimine
 
+Eeldamise lõpetamine
+
 
 
 
