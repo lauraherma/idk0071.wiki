@@ -216,6 +216,8 @@ Developisse otse pushimine
 
 Eeldamise lõpetamine
 
+Ei tohi eirata console erroreid
+
 
 
 
