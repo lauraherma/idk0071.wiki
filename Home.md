@@ -171,3 +171,57 @@ Mahu hinnang: 1-mitte väga mahukas, 5-väga mahukas
     Optimise The Whole
 
     Decide as late as possible
+
+
+
+### Esimene retrospektiiv
+
+
+## More
+
+Tulemuslik töö
+
+Kui keegi jääb hätta siis kiiremini aidata
+
+Testida
+
+Oma branchis tegutsemine
+
+Ühtne vormistus
+
+Clean code
+
+Kontrollida ennast enne pushimist eriti kui plaanid developiga mergeda hiljem
+
+
+## Less
+
+Muretseda
+
+Kokkulepetest mitte kinni pidamine
+
+Plaanidest kõrvalekaldumine
+
+
+## Start
+
+Dokumentatsiooni tegemine
+
+Uue andmebaasi serveri leidmine
+
+
+## Stop
+
+Developisse otse pushimine
+
+
+
+
+## Keep
+
+Hea tiimitöö
+
+Tihe suhtulus
+
+Ausus ja otsekohesus
+
