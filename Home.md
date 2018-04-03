@@ -229,3 +229,4 @@ Tihe suhtulus
 
 Ausus ja otsekohesus
 
+![](https://ibb.co/ifRh6c)
