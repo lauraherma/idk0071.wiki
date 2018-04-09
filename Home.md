@@ -243,7 +243,9 @@ Selles iteratsioonis lisasime axiose, et liidestada front-end ja back-end.
 
 ## Millised olid iga tiimiliikme panused?
 Triinu Erik – backend, backendi frontendi liidestamine
+
 Laura Herma – frontend, product owner
+
 Laura Ernits – jooksvad küsimused, andmebaasi uuendus
 
 ## Millised probleemid jäid lahendada 3. iteratsiooniks?
