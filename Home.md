@@ -253,5 +253,5 @@ Kolmandas iteratsioonis on vaja ära lahendada päringute probleem, hetkel tuleb
 Lisaks peaksime rohkem kõik koos kokku saama ja koos proovima arendada, sest kui igaüks teeb omal ajal omas kohas võib juhtuda, et koodid ei lähe kokku või ei saa me üksteise osadest väga täpselt aru. Proovime ka jaotada osasid paremini. Selles iteratsioonis olid erinevad koodi osad üksteisega nii tugevalt seotud, et neid oli raske tükeldada.
 
 ## Mis veel teha on jäänud?
-Kolmandas iteratsioonis plaanime, et backendis saab külastusaegu muuta ja kustutada. Kalendris saab päevi edasi-tagasi muuta ja ka kuupäevaliselt aegu vaadata. Samuti peame looma vaate, kus on võimalik näha ja muuta juuksurite infot (nagu hetkel on klientidega). Hetkel oleme rohkem tegelenud funktsionaalsusega ja proovime kolmandas iteratsioonis hakata ka disainile keskenduma. 
+Kolmandas iteratsioonis plaanime, et backendis saab külastusaegu muuta ja kustutada. Kalendris saab päevi edasi-tagasi muuta ja ka kuupäevaliselt aegu vaadata. Samuti peame looma vaate, kus on võimalik näha ja muuta juuksurite infot (nagu hetkel on klientidega). Hetkel oleme rohkem tegelenud funktsionaalsusega ja proovime kolmandas iteratsioonis hakata ka disainile keskenduma. Samuti peame sünnikuupäeva lisamise korda tegema, hetkel paneb hetkekuupäeva.
 
