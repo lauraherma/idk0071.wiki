@@ -239,7 +239,7 @@ Ausus ja otsekohesus
 Arendame broneerimissüsteemi juuksuritele. Süsteemis on võimalik juuksureid, kliente ja kohtumisi lisada, muuta ja kustutada. Eriliseks teeb broneermissüteemi, et seda on lihtne kasutada ja on orienteeritud väikestele salongidele. Lisaks on olemas spetsiaalne värviandmete ehk värviretsepti lisamisvõimalus, mida saab iga kliendi külastuskorra kohta salvestada. Siiani on salongis kasutusel pabermärkmik kõigi juuksurite jaoks ja värvikaartide kartoteeg, kus iga värvikaardi peal on värviretseptid iga külastuskorra kohta. Kui juuksur oma töövälisel ajal soovib kellelegi aega panna peab ta eraldi salongi helistama, siis kliendile tagasi helistama jne. Kui broneermissüsteemi saab kasutada igal pool jääb selline edasi-tagasi helistamine ära ja säästab palju aega.
 
 ## Mida grupp tegi selle iteratsiooni ajal?
-Selles iteratsioonis lisasime axiose, et liidestada front-end ja back-end. 
+Arendasime edasi Appointmenti modali, lisasime värvikaardi lisamise võimaluse. Samuti on frondi poole pealt olemas võimalus appointmenti andmeid muuta, kuid selle funktsionaalsus veel puudub. Liidestasime axiose abil frondi ja backi (on võimalik lisada kliente, juuksureid, appointmente, kuid veel pole võimalik kustutada ega muuta infot). Õiged andmed tulevad nüüd andmebaasist ja kuvatakse kalendrisse. Kirjutasime testid.
 
 ## Millised olid iga tiimiliikme panused?
 Triinu Erik – backend, backendi frontendi liidestamine
