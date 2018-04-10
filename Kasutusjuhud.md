@@ -155,31 +155,6 @@ Mahu hinnang: 1-mitte väga mahukas, 5-väga mahukas
 
 
 
-
-### Lean põhimõtted meie projektis:
-
-    Deliver Fast
-
-    Amplify learning
-
-    Eliminate Waste
-
-    Build Quality In
-
-    Respect People
-
-    Optimise The Whole
-
-    Decide as late as possible
-
-
-
-### Esimene retrospektiiv
-
-
-
 ### Burndown
 
 ![](https://ibb.co/ifRh6c)
-
-### 2. iteratsiooni aruanne
