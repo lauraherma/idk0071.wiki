@@ -153,8 +153,3 @@ Mahu hinnang: 1-mitte väga mahukas, 5-väga mahukas
     inimesed peavad tegema Springiga projekti. Vähim, mis te teha võiks, oleks praktikumides projekti setupi kasvõi
     õpetada.
 
-
-
-### Burndown
-
-![](https://ibb.co/ifRh6c)
