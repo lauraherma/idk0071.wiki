@@ -1,3 +1,3 @@
 # Uue aja lisamise workflow
 
-![](https://pasteboard.co/Hkd563f.png)
+![](https://cdn.pbrd.co/images/Hkd563f.png)
