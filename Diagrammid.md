@@ -4,4 +4,4 @@
 
 # Andmebaasi diagramm
 
-![](https://pasteboard.co/Hkd6Yw5.png)
+![](https://cdn.pbrd.co/images/Hkd6Yw5.png)
