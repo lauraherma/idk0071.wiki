@@ -2,6 +2,6 @@
 
 ![](https://cdn.pbrd.co/images/Hkd563f.png)
 
-#Andmebaasi diagramm
+# Andmebaasi diagramm
 
 ![](https://pasteboard.co/Hkd6Yw5.png)
